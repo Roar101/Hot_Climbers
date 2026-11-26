@@ -30,8 +30,10 @@ AudioManager="*res://Scenes/Managers/AudioManager.tscn"
 
 [display]
 
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/size/viewport_width=384
+window/size/viewport_height=216
+window/size/mode=3
+window/stretch/mode="viewport"
 
 [dotnet]
 
@@ -39,7 +41,7 @@ project/assembly_name="2D-Platformer-Starter"
 
 [editor_plugins]
 
-enabled=PackedStringArray()
+enabled=PackedStringArray("res://addons/wfc/plugin.cfg")
 
 [global_group]
 
@@ -80,4 +82,5 @@ Down={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 environment/defaults/default_clear_color=Color(0.105469, 0.457031, 0.730469, 1)
