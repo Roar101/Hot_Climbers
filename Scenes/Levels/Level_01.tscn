@@ -145,9 +145,10 @@ position = Vector2(150, 318)
 [node name="Camera2D" type="Camera2D" parent="Player1" unique_id=196397238]
 position = Vector2(16, 36)
 limit_left = 0
-limit_bottom = 705
+limit_top = -10000005
+limit_bottom = 700
 limit_smoothed = true
-position_smoothing_enabled = true
+position_smoothing_speed = 10.0
 drag_horizontal_enabled = true
 drag_vertical_enabled = true
 drag_left_margin = 0.4

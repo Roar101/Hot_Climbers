@@ -208,22 +208,24 @@ func respawn_tween():
 	)
 
 
-func jump_tween():
-	var tween = create_tween()
-
+func jump_tween(): # Gem spritens nuværende grundskala fra Inspector 
+	var base_scale = player_sprite.scale
+	
+	var tween = create_tween() 
+	# Lav squash &amp; stretch på spriten i forhold til dens grundskala
+	tween.tween_property( 
+		player_sprite, 
+		"scale", 
+		Vector2(base_scale.x * 0.7, base_scale.y * 1.4), 
+		0.1 
+	) 
+	# Vend tilbage til spritens rigtige grundskala 
 	tween.tween_property(
-		self,
+		player_sprite,
 		"scale",
-		Vector2(0.7, 1.4),
-		0.1
-	)
-
-	tween.tween_property(
-		self,
-		"scale",
-		Vector2.ONE,
-		0.1
-	)
+		base_scale,
+		0.1 
+		)
 
 
 func _on_collision_body_entered(body):

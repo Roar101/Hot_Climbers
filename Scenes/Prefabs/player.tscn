@@ -170,7 +170,7 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n4sts"]
-radius = 27.0
+radius = 23.0
 height = 66.0
 
 [sub_resource type="Curve" id="Curve_m2jh0"]
@@ -182,7 +182,7 @@ offsets = PackedFloat32Array(0.25, 1)
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tvbjh"]
-size = Vector2(58, 69)
+size = Vector2(44, 69)
 
 [node name="Player" type="CharacterBody2D" unique_id=438928990 groups=["Player"]]
 script = ExtResource("1_qt7d6")
@@ -191,7 +191,7 @@ script = ExtResource("1_qt7d6")
 position = Vector2(1, -35.500004)
 scale = Vector2(2.6132813, 2.171875)
 sprite_frames = SubResource("SpriteFrames_4nss6")
-animation = &"Land"
+animation = &"Jump"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=746412800]
 position = Vector2(2.08165e-12, -33)
@@ -239,7 +239,7 @@ color_ramp = SubResource("Gradient_3gc37")
 position = Vector2(2.08165e-12, -48)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Collision" unique_id=1200441045]
-position = Vector2(0, 14.5)
+position = Vector2(-1, 14.5)
 shape = SubResource("RectangleShape2D_tvbjh")
 
 [connection signal="body_entered" from="Collision" to="." method="_on_collision_body_entered"]
