@@ -32,7 +32,6 @@ AudioManager="*res://Scenes/Managers/AudioManager.tscn"
 
 window/size/viewport_width=384
 window/size/viewport_height=216
-window/size/mode=3
 window/stretch/mode="viewport"
 
 [dotnet]
