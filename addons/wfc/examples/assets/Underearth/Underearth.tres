@@ -1,6 +1,6 @@
 [gd_resource type="TileSet" format=3 uid="uid://835n3cpedbjf"]
 
-[ext_resource type="Texture2D" path="res://addons/wfc/examples/assets/Underearth/set.png" id="1_awtrr"]
+[ext_resource type="Texture2D" uid="uid://chflmixx241ld" path="res://addons/wfc/examples/assets/Underearth/set.png" id="1_awtrr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w0sa7"]
 texture = ExtResource("1_awtrr")

@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://ycmo1smsskfs"]
 
-[ext_resource type="Script" path="res://addons/wfc/nodes/generator_2d.gd" id="1_4caik"]
-[ext_resource type="Script" path="res://addons/wfc/runners/runner_multithreaded_settings.gd" id="2_uk5qd"]
-[ext_resource type="Script" path="res://addons/wfc/problems/2d/rules_2d.gd" id="3_u6w7h"]
-[ext_resource type="TileSet" path="res://addons/wfc/examples/assets/kenney-tiny-dungeon/tile-set.tres" id="3_wrga2"]
+[ext_resource type="Script" uid="uid://qqvwbi4wrolx" path="res://addons/wfc/nodes/generator_2d.gd" id="1_4caik"]
+[ext_resource type="Script" uid="uid://cgfsqv1fb44e8" path="res://addons/wfc/runners/runner_multithreaded_settings.gd" id="2_uk5qd"]
+[ext_resource type="Script" uid="uid://dsbwjp3cuafpt" path="res://addons/wfc/problems/2d/rules_2d.gd" id="3_u6w7h"]
+[ext_resource type="TileSet" uid="uid://dgefkshuslimj" path="res://addons/wfc/examples/assets/kenney-tiny-dungeon/tile-set.tres" id="3_wrga2"]
 
 [sub_resource type="GDScript" id="GDScript_sq3cg"]
 script/source = "extends Node2D

@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://doe68voylv71r" path="res://Assets/Tiles/Ladder.png" id="1_k55i1"]
 [ext_resource type="Texture2D" uid="uid://dffjqncrd1l10" path="res://Assets/Tiles/Volcano_Temple.png" id="2_0bbwo"]
+[ext_resource type="Script" uid="uid://qqvwbi4wrolx" path="res://addons/wfc/nodes/generator_2d.gd" id="3_0bbwo"]
+[ext_resource type="PackedScene" uid="uid://njn5ms7l4yjs" path="res://Scenes/Levels/sampleTileLayer.tscn" id="4_m657f"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m657f"]
 texture = ExtResource("1_k55i1")
@@ -167,3 +169,13 @@ sources/13 = SubResource("TileSetAtlasSource_m657f")
 
 [node name="GenratedMap" type="TileMapLayer" parent="." unique_id=396907147]
 tile_set = SubResource("TileSet_dlpv6")
+
+[node name="WFC2DGenerator" type="Node" parent="." unique_id=1365991485]
+script = ExtResource("3_0bbwo")
+target = NodePath("../GenratedMap")
+rect = Rect2i(0, 0, 20, 30)
+positive_sample = NodePath("../Sample")
+start_on_ready = true
+metadata/_custom_type_script = "uid://qqvwbi4wrolx"
+
+[node name="Sample" parent="." unique_id=1503943781 instance=ExtResource("4_m657f")]
